@@ -1,0 +1,16 @@
+{
+  "memory": {
+    "facts": [
+      "User is building open agent memory infrastructure",
+      "Preferred license is MIT"
+    ],
+    "decisions": [
+      "Use self-describing JSON blocks at the end of responses"
+    ],
+    "open_tasks": [
+      "Publish reference extractor",
+      "Document integration pattern"
+    ],
+    "context": "Developing lightweight, zero-extra-call agent memory protocol"
+  }
+}
